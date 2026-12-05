@@ -1,6 +1,6 @@
-# Vaultwarden 1.37 Password Manager: composer spec
+# Vaultwarden Password Manager: composer spec
 
-Listing name: **Vaultwarden 1.37 Password Manager**
+Listing name: **Vaultwarden Password Manager**
 Description (71 chars): Bitwarden-compatible password vault with Postgres and encrypted backups
 Category: Authentication. Icon: `https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/vaultwarden.svg`
 Repository: `baranberkay96/vaultwarden-railway` (this folder is the repo root).

@@ -1,5 +1,5 @@
 {
-  "name": "Vaultwarden 1.37 Password Manager",
+  "name": "Vaultwarden Password Manager",
   "description": "Bitwarden-compatible password vault with Postgres and encrypted backups",
   "category": "Authentication",
   "tags": [
@@ -311,5 +311,6 @@
   },
   "buckets": [
     "Bucket"
-  ]
+  ],
+  "idSeed": "Vaultwarden 1.37 Password Manager"
 }
